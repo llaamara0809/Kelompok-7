@@ -1,17 +1,3 @@
-// sipus.h - definisi tipe data dan prototipe fungsi
-// SiPus: Sistem Peminjaman Perpustakaan Mini
-// Kelompok 7 - Kelas E - Pemrograman dan Struktur Data
-// Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Udayana, 2026
-//
-// Mahasiswa A : Pande Made Dhilla Aprilia Erista    (NIM 260530911141)
-// Mahasiswa B : I Gusti Ayu Nandini Amara Santi     (NIM 260530911060)
-// Repository  : https://github.com/ayunandiniamarasanti-ctrl/Kelompok7
-//
-// Riwayat versi:
-//   Milestone 1-2 : F1 dan F2 (beserta array dinamis ketiga daftar).
-//   Milestone 3-4 : F3-F8 dan fitur tambahan penyimpanan berkas (fstream).
-// Seluruh struct, atribut, konstanta, dan prototipe dari PDF dosen
-// dipertahankan. Tambahan kelompok selalu diberi keterangan "tambahan".
 #ifndef SIPUS_H
 #define SIPUS_H
 
