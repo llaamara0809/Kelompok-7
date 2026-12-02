@@ -9,7 +9,7 @@ Anggota kelompok
   I Gusti Ayu Nandini Amara Santi      NIM 260530911060   (Mahasiswa B)
 
 Repository
-  https://github.com/ayunandiniamarasanti-ctrl/Kelompok7
+https://github.com/llaamara0809/Kelompok-7.git
 
 
 1. DESKRIPSI PROGRAM
